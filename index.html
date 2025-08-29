@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model and HTML</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="main-container">
+        <!--header-->
+        <header>
+            <h1>HTML and CSS</h1>
+            <p class="tagline">Demonstration of the BOX Model</p>
+        </header>
+
+        <!--The Navigation Bar-->
+        <nav class="navigation">
+            <ul class="nav-list">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Deliverables</a></li>
+                <li><a href="#">Contacts</a></li>
+                <li><a href="#">Support</a></li
+            </ul>
+        </nav>
+
+         <!-- Main Content Page-->
+        <main class="content-container">
+            <!-- The Login Form Section -->
+            <section class="login-section box-model-demo">
+                <h2>User Login Form</h2>
+                <p class="instruction">Please enter your credentials here..</p>
+                
+                <form class="login-form">
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" placeholder="Enter your username" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Login</button>
+                </form>
+            </section>
+
+            <!-- Info Section -->
+            <section class="info-section box-model-example">
+                <div class="image-container">
+                    <img src="https://images.stockcake.com/public/c/e/b/cebc0766-7dad-409f-ab4c-e032318f0491_large/coding-on-screen-stockcake.jpg" 
+                         alt="Codescreen" class="feature-img">
+                </div>
+                <h2>The Future is in Tech</h2>
+                <p>Let's stay on progress and keep learning. The journey of chasing the future has already begun!</p>
+                
+                <!-- Box Model illustration and Visualization -->
+                <div class="box-model-visualization">
+                    <h3>CSS Box Model</h3>
+                    <div class="box-model">
+                        <div class="margin-box">Margin
+                            <div class="border-box">Border
+                                <div class="padding-box">Padding
+                                    <div class="content-box">
+                                        Content
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="box-labels">
+                        <span>Margin</span>
+                        <span>Border</span>
+                        <span>Padding</span>
+                        <span>Content</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+    </div>
+</body>
+</html>
